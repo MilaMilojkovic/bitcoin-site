@@ -1,0 +1,88 @@
+/*
+
+> 0px   XS - NO NAME
+
+
+> 576px SM - small devices
+
+
+
+> 768px MD  - medium devices
+
+
+> 992px  LG    large devices
+
+
+
+> 1200px  XL   extra large devices
+
+*/
+@media (min-width: 576px) {
+  @media (min-width: 576px) {
+    .images-gallery .col-sm-2 {
+      flex: 0 0 20%;
+      max-width: 20%;
+    }
+  }
+}
+@media (min-width: 768px) {
+  .lead-slider .col-lg-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .owl-carousel .owl-stage {
+    display: flex;
+    justify-content: center;
+  }
+  .price-card,
+  .price-card-middle {
+    margin: 0 auto;
+  }
+  .space {
+    margin: 0 1.5rem;
+    display: inline-block;
+  }
+}
+@media (min-width: 992px) {
+  .navbar-collapse {
+    margin-left: 70px;
+  }
+  .carousel-inner .dots {
+    justify-content: center;
+    position: absolute;
+    top: 625px;
+  }
+  .navbar-collapse {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .navbar-collapse .btn-bitcoin {
+    margin: 0;
+    text-align: right;
+    padding: 25px 70px;
+  }
+  .testimonials-item {
+    padding: 0;
+    max-width: 460px;
+    max-height: 480px;
+  }
+  .testimonials .carousel-inner .dots {
+    bottom: -45px;
+  }
+  .testimonials-item .testimonials-blockquote {
+    line-height: 30px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+  .navbar-light .navbar-nav .nav-link {
+    margin-left: 30px;
+    padding-left: 10px;
+  }
+  .testimonials-item {
+    max-width: 540px;
+    max-height: 500px;
+  }
+}
